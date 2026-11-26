@@ -117,6 +117,7 @@
     <symbol id="i-heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round" d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.3a4.3 4.3 0 0 1 7.5 2.5C19.5 15.4 12 20 12 20z"/></symbol>
     <symbol id="i-image" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="3"/><circle cx="9" cy="10" r="1.8"/><path d="M21 16l-5-5-8.5 8.5"/></g></symbol>
     <symbol id="i-news" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4.5h11a1 1 0 0 1 1 1V19a1.5 1.5 0 0 0 3 0V9h-3"/><path d="M5 4.5a1 1 0 0 0-1 1V18a1.5 1.5 0 0 0 1.5 1.5H18.5"/><path d="M7.5 8.5h6M7.5 12h6M7.5 15.5h4"/></g></symbol>
+    <symbol id="i-flag" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4"/><path d="M5 4.5c2.2-1.2 4.4-1.2 6.6 0s4.4 1.2 6.9 0v9c-2.5 1.2-4.7 1.2-6.9 0s-4.4-1.2-6.6 0"/></g></symbol>
     <symbol id="i-info" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.1"/></g></symbol>
   </svg>
 
@@ -162,6 +163,7 @@
         </button>
       </div>
       <nav aria-label="Menu">
+        <a class="menu__topic" href="#event"><svg class="icon" aria-hidden="true"><use href="#i-flag"/></svg><span class="menu__en">EVENT</span><span data-i18n="nav.event">WePlay Expo 2026 出展</span></a>
         <ul class="menu__grid">
           <li><a href="#movie"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg><span class="menu__en">MOVIE</span><span data-i18n="nav.movie">ムービー</span></a></li>
           <li><a href="#about"><svg class="icon" aria-hidden="true"><use href="#i-slime"/></svg><span class="menu__en">ABOUT</span><span data-i18n="nav.about">ゲーム概要</span></a></li>
@@ -205,7 +207,16 @@
           <span data-i18n="ticker.2">ドットイート風ヌメヌメ×おにごっこアクション</span>
           <span data-i18n="ticker.3">日本語フルボイス／9言語対応</span>
           <span data-i18n="ticker.4">ボイスコミック第1話 公開中</span>
+          <span data-i18n="ticker.5">初の海外出展！中国・上海「WePlay Expo 2026」出展</span>
         </div>
+      </div>
+
+      <div class="topic">
+        <a class="topic__link" href="#event">
+          <span class="topic__label">TOPICS</span>
+          <span class="topic__text" data-i18n-html="topic.text"><span class="ib">初の海外出展！</span><span class="ib">中国・上海「WePlay Expo 2026」に</span><span class="ib">出展しました</span></span>
+          <svg class="icon icon--sm topic__arrow" aria-hidden="true"><use href="#i-next"/></svg>
+        </a>
       </div>
     </section>
 
@@ -333,10 +344,81 @@
             <li class="chip" data-i18n="hero.price">500円（税込）</li>
             <li class="chip" data-i18n="hero.voice">日本語フルボイス</li>
           </ul>
+          <p class="sale-note" data-until="2026-12-01T03:00:00+09:00" hidden><span class="sale-note__tag">80% OFF</span><span data-i18n-html="sale.note"><span class="ib">WePlay出展記念セール開催中！</span><span class="ib">12月1日（火）午前3時まで</span></span></p>
           <a class="btn btn--primary btn--lg js-steam-link" href="https://store.steampowered.com/app/3820430/?l=japanese" target="_blank" rel="noopener">
             <svg class="icon" aria-hidden="true"><use href="#i-steam"/></svg>
             <span data-i18n="ui.buy">Steamで購入する</span>
           </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== イベント出展（WePlay Expo 2026） ========== -->
+    <section class="section event" id="event" aria-labelledby="event-title">
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="sec-eyebrow" aria-hidden="true">EVENT</p>
+          <h2 class="sec-title" id="event-title" data-i18n="event.title">イベント出展</h2>
+        </header>
+
+        <article class="event-card reveal">
+          <div class="event-card__photos" data-gallery="event">
+            <button class="event-card__photo event-card__photo--main" type="button" data-full="assets/img/event/weplay-booth.webp">
+              <img src="assets/img/event/weplay-booth-s.webp" srcset="assets/img/event/weplay-booth-s.webp 720w, assets/img/event/weplay-booth.webp 1331w" sizes="(min-width: 960px) 600px, 92vw" width="1331" height="832" loading="lazy" decoding="async"
+                   alt="WePlay Expo 2026 の『ガーデンハント』試遊ブース。404 Not Found（SHIBUYA, TOKYO）のパネルの前で、来場者がゲームを遊んでいる様子" data-i18n-attr="alt:event.photo1">
+            </button>
+            <button class="event-card__photo" type="button" data-full="assets/img/event/weplay-booth2.webp">
+              <img src="assets/img/event/weplay-booth2-s.webp" width="720" height="450" loading="lazy" decoding="async"
+                   alt="『ガーデンハント』の展示パネルと、試遊台に並ぶ来場者" data-i18n-attr="alt:event.photo2">
+            </button>
+            <button class="event-card__photo" type="button" data-full="assets/img/event/weplay-venue.webp">
+              <img src="assets/img/event/weplay-venue-s.webp" width="720" height="450" loading="lazy" decoding="async"
+                   alt="多くの来場者でにぎわう WePlay Expo 2026 の会場（国家会展中心・上海）" data-i18n-attr="alt:event.photo3">
+            </button>
+          </div>
+
+          <div class="event-card__body">
+            <p class="event-card__badges">
+              <span class="event-badge event-badge--hot" data-i18n="event.badge1">初の海外出展</span>
+              <span class="event-badge" data-i18n="event.badge2">404 Not Found セレクション</span>
+            </p>
+            <h3 class="event-card__title" data-i18n-html="event.heading"><span class="ib">中国・上海</span><span class="ib">「WePlay Expo 2026」に</span><span class="ib">出展しました！</span></h3>
+            <p class="event-card__lead" data-i18n-html="event.lead">『ガーデンハント』は、2026年11月21日・22日に中国・上海で開催された、中国最大級のゲーム展示イベント「WePlay Expo 2026」に出展しました。<strong><span class="ib">『ガーデンハント』にとって、</span><span class="ib">初めての海外出展です！</span></strong></p>
+            <dl class="event-card__facts">
+              <div><dt data-i18n="event.dateLabel">会期</dt><dd data-i18n-html="event.date"><span class="ib">2026年11月21日（土）・</span><span class="ib">22日（日）</span></dd></div>
+              <div><dt data-i18n="event.venueLabel">会場</dt><dd data-i18n="event.venue">国家会展中心（上海）</dd></div>
+              <div><dt data-i18n="event.boothLabel">出展</dt><dd data-i18n-html="event.booth"><span class="ib">404 Not Found（東京・渋谷）の</span><span class="ib">セレクションに選出</span></dd></div>
+            </dl>
+            <p class="event-card__text" data-i18n-html="event.text">東京・渋谷を拠点にインディーゲームクリエイターの活動を支援する「404 Not Found」のセレクションに選出いただき、出展が実現しました。会場では本当にたくさんの方に遊んでいただき、国や言語を越えて『ガーデンハント』を楽しんでくださる姿を、目の前で見ることができました。</p>
+            <div class="event-card__links">
+              <a class="btn btn--sky btn--sm" href="https://store.steampowered.com/news/app/3820430/view/672886171588625971?l=japanese" data-steam-href="https://store.steampowered.com/news/app/3820430/view/672886171588625971" target="_blank" rel="noopener">
+                <svg class="icon icon--sm" aria-hidden="true"><use href="#i-steam"/></svg>
+                <span data-i18n="event.report">出展レポートを読む</span>
+              </a>
+              <a class="text-link" href="https://www.weplayexpo.com/" target="_blank" rel="noopener">
+                <span data-i18n="event.official">WePlay Expo 公式サイト</span>
+                <svg class="icon icon--sm" aria-hidden="true"><use href="#i-ext"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <div class="event-sale reveal" data-until="2026-12-01T03:00:00+09:00" hidden>
+          <p class="event-sale__off">80<small>% OFF</small></p>
+          <div class="event-sale__body">
+            <p class="event-sale__title" data-i18n-html="sale.title"><span class="ib">WePlay出展記念</span><span class="ib">80%OFFセール開催中！</span></p>
+            <p class="event-sale__until" data-i18n="sale.until">2026年12月1日（火）午前3時まで（日本時間）</p>
+          </div>
+          <div class="event-sale__actions">
+            <a class="btn btn--primary js-steam-link" href="https://store.steampowered.com/app/3820430/?l=japanese" target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#i-steam"/></svg>
+              <span data-i18n="ui.buy">Steamで購入する</span>
+            </a>
+            <a class="text-link" href="https://store.steampowered.com/sale/WePlayExpo2026?l=japanese" data-steam-href="https://store.steampowered.com/sale/WePlayExpo2026" target="_blank" rel="noopener">
+              <span data-i18n="sale.page">Steam「WePlay Expo 2026」特集ページ</span>
+              <svg class="icon icon--sm" aria-hidden="true"><use href="#i-ext"/></svg>
+            </a>
+          </div>
         </div>
       </div>
     </section>
@@ -556,7 +638,7 @@
           <p class="sec-lead" data-i18n="ss.hint">画像をタップすると拡大表示します</p>
         </header>
 
-        <ul class="gallery reveal" data-gallery>
+        <ul class="gallery reveal" data-gallery="shots">
           <li><button type="button" data-full="assets/img/ss/06-fever.webp"><img src="assets/img/ss/06-fever-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="スクリーンショット 1"></button></li>
           <li><button type="button" data-full="assets/img/ss/01-title.webp"><img src="assets/img/ss/01-title-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="スクリーンショット 2"></button></li>
           <li><button type="button" data-full="assets/img/ss/03-mission.webp"><img src="assets/img/ss/03-mission-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="スクリーンショット 3"></button></li>
@@ -626,6 +708,7 @@
         </header>
 
         <ul class="media-list reveal" data-more-list data-more-count="6">
+          <li><a class="media-item" href="https://news.17173.com/content/11262026/001120893.shtml" target="_blank" rel="noopener" lang="zh-Hans"><span class="media-item__meta"><time datetime="2026-11-26">2026.11.26</time><span class="media-item__outlet">17173.com</span><span class="badge">CN</span></span><span class="media-item__title">《花园狩猎》首次海外参展！WePlay参展纪念限时80%折扣！</span><svg class="icon icon--sm media-item__ext" aria-hidden="true"><use href="#i-ext"/></svg></a></li>
           <li><a class="media-item" href="https://gamemakers.jp/article/2026_02_13_131159/" target="_blank" rel="noopener" lang="ja"><span class="media-item__meta"><time datetime="2026-02-13">2026.02.13</time><span class="media-item__outlet">ゲームメーカーズ</span></span><span class="media-item__title">初開催の「SHIBUYA GAMES WEEK 2026」現地レポート！ゲームを楽しむ、そして“ゲームを通じて渋谷の街を知る”都市型ゲームフェス</span><svg class="icon icon--sm media-item__ext" aria-hidden="true"><use href="#i-ext"/></svg></a></li>
           <li><a class="media-item" href="https://www.4gamer.net/games/991/G999110/20260206031/" target="_blank" rel="noopener" lang="ja"><span class="media-item__meta"><time datetime="2026-02-06">2026.02.06</time><span class="media-item__outlet">4Gamer.net</span></span><span class="media-item__title">渋谷に行くなら，ふらりとゲームも楽しもう。都市型ゲームフェス「SHIBUYA GAMES WEEK」で遊べるインディーゲームまとめ</span><svg class="icon icon--sm media-item__ext" aria-hidden="true"><use href="#i-ext"/></svg></a></li>
           <li><a class="media-item" href="https://mudauchi.info/428906" target="_blank" rel="noopener" lang="ja"><span class="media-item__meta"><time datetime="2026-01-20">2026.01.20</time><span class="media-item__outlet">ムダウチゲームズ</span></span><span class="media-item__title">『ガーデンハント』“あの角を曲がったら…？”のドキドキ感がやみつきになる！ヌメヌメ×おにごっこアクションが1月16日に配信開始。</span><svg class="icon icon--sm media-item__ext" aria-hidden="true"><use href="#i-ext"/></svg></a></li>

@@ -575,6 +575,131 @@ kbd {
 .controls__list dd { font-weight: 700; }
 .controls__note { grid-column: 1 / -1; font-size: .86rem; color: var(--ink-500); line-height: 1.8; }
 
+/* ---------- TOPICS（キービジュアル直下のお知らせ） ---------- */
+.topic {
+  background: linear-gradient(180deg, var(--sky-100) 0%, var(--sky-50) 100%);
+  padding: 14px var(--gutter);
+}
+.topic__link {
+  display: flex; align-items: center; gap: 12px;
+  max-width: 760px; margin: 0 auto;
+  padding: 10px 14px 10px 10px;
+  border-radius: 999px; background: #fff;
+  border: 1.5px solid var(--pink-200);
+  box-shadow: 0 6px 18px rgba(184, 82, 127, .08);
+  color: var(--ink-900); text-decoration: none;
+  transition: transform .18s ease, border-color .18s ease;
+}
+.topic__link:hover { transform: translateY(-1px); border-color: var(--pink-400); }
+.topic__label {
+  flex: none; padding: 4px 12px; border-radius: 999px;
+  background: linear-gradient(90deg, #f7b6d4, #c9b9f5);
+  color: #fff; font-family: var(--font-display); font-weight: 600; font-size: .74rem; letter-spacing: .08em; line-height: 1.4;
+}
+.topic__text { flex: 1; min-width: 0; font-family: var(--font-head); font-weight: var(--head-weight); font-size: .92rem; line-height: 1.55; }
+.topic__arrow { flex: none; color: var(--pink-400); }
+@media (max-width: 640px) {
+  .topic { padding: 12px 12px; }
+  .topic__link { border-radius: 18px; align-items: center; padding: 10px 12px 10px 10px; gap: 10px; }
+  .topic__text { font-size: .86rem; }
+}
+
+/* メニュー内のお知らせリンク */
+.menu__topic {
+  display: grid; grid-template-columns: 32px 1fr; grid-template-rows: auto auto; align-items: center; column-gap: 8px;
+  margin-bottom: 8px; padding: 8px 12px 8px 10px; min-height: 56px;
+  border-radius: 16px; text-decoration: none; color: var(--ink-900);
+  background: linear-gradient(90deg, var(--pink-100), var(--lav-100));
+  border: 1.5px solid var(--pink-200);
+}
+.menu__topic .icon { grid-row: 1 / span 2; width: 24px; height: 24px; color: var(--pink-700); justify-self: center; }
+.menu__topic > span:last-child { align-self: start; font-family: var(--font-head); font-weight: var(--head-weight); font-size: .84rem; line-height: 1.35; }
+
+/* 購入ボタン上のセール告知 */
+.sale-note {
+  display: inline-flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 10px;
+  margin: 0 0 4px; padding: 6px 16px 6px 6px;
+  border-radius: 999px; background: #fff;
+  border: 1.5px solid var(--pink-200);
+  color: var(--pink-700); font-weight: 700; font-size: .88rem; line-height: 1.5;
+}
+.sale-note[hidden] { display: none; }
+.sale-note__tag {
+  padding: 2px 10px; border-radius: 999px; background: var(--pink-700); color: #fff;
+  font-family: var(--font-display); font-weight: 600; letter-spacing: .03em;
+}
+@media (max-width: 640px) { .sale-note { border-radius: 18px; padding: 8px 14px; } }
+
+/* ---------- EVENT（WePlay Expo 2026） ---------- */
+.event {
+  background:
+    radial-gradient(circle at 12% 18%, rgba(253, 224, 238, .7) 0, transparent 38%),
+    radial-gradient(circle at 88% 82%, rgba(232, 226, 255, .8) 0, transparent 40%),
+    var(--sky-50);
+}
+.event-card {
+  display: grid; gap: clamp(20px, 3.5vw, 40px);
+  background: #fff; border-radius: var(--radius-xl); box-shadow: var(--shadow-card);
+  padding: clamp(14px, 2.4vw, 28px);
+}
+@media (min-width: 960px) {
+  .event-card { grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); align-items: center; }
+}
+.event-card__photos { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.event-card__photo {
+  display: block; padding: 0; border: 0; background: var(--sky-100); cursor: zoom-in;
+  border-radius: var(--radius-md); overflow: hidden;
+}
+.event-card__photo img { width: 100%; height: 100%; aspect-ratio: 16 / 10; object-fit: cover; transition: transform .3s ease; }
+.event-card__photo:hover img { transform: scale(1.03); }
+.event-card__photo--main { grid-column: 1 / -1; }
+.event-card__body { display: flex; flex-direction: column; gap: 14px; padding: 0 clamp(4px, 1vw, 10px) 6px; }
+.event-card__badges { display: flex; flex-wrap: wrap; gap: 6px; }
+.event-badge {
+  padding: 3px 12px; border-radius: 999px;
+  background: var(--lav-100); color: var(--lav-700);
+  font-weight: 700; font-size: .8rem; line-height: 1.5;
+}
+.event-badge--hot { background: var(--pink-700); color: #fff; }
+.event-card__title {
+  font-family: var(--font-head); font-weight: var(--head-weight);
+  font-size: clamp(1.3rem, 3.4vw, 1.75rem); line-height: 1.45;
+  color: var(--blue-700);
+}
+.event-card__lead { font-size: .98rem; line-height: 1.9; }
+.event-card__lead strong { display: block; margin-top: .5em; font-size: 1.04em; color: var(--pink-700); }
+.event-card__lead strong > span { background: linear-gradient(transparent 62%, var(--pink-100) 62%); }
+.event-card__facts { display: grid; gap: 6px; padding: 12px 16px; border-radius: var(--radius-md); background: var(--sky-100); }
+.event-card__facts div { display: grid; grid-template-columns: 4.6em 1fr; gap: 10px; align-items: baseline; }
+@media (max-width: 480px) { .event-card__facts div { grid-template-columns: 3.4em 1fr; gap: 6px; } }
+.event-card__facts dt { font-size: .78rem; font-weight: 700; color: var(--blue-700); }
+.event-card__facts dd { font-weight: 700; font-size: .92rem; line-height: 1.6; }
+.event-card__text { font-size: .93rem; color: var(--ink-700); line-height: 1.95; }
+.event-card__links { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; }
+
+.event-sale {
+  display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 14px 22px;
+  margin-top: 20px; padding: 16px 22px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(90deg, var(--butter-100), var(--pink-50));
+  border: 2px dashed var(--pink-200);
+}
+.event-sale[hidden] { display: none; }
+.event-sale__off {
+  font-family: var(--font-display); font-weight: 700; font-size: 2.6rem; line-height: 1;
+  color: var(--pink-700);
+}
+.event-sale__off small { font-size: .42em; margin-left: 2px; }
+.event-sale__title { font-family: var(--font-head); font-weight: var(--head-weight); font-size: 1.05rem; line-height: 1.5; }
+.event-sale__until { font-size: .84rem; color: var(--ink-700); margin-top: 2px; }
+.event-sale__actions { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.event-sale__actions .text-link { font-size: .82rem; }
+@media (max-width: 720px) {
+  .event-sale { grid-template-columns: auto 1fr; padding: 16px; }
+  .event-sale__actions { grid-column: 1 / -1; }
+  .event-sale__actions .btn { width: 100%; }
+}
+
 /* ---------- STORY（淡いレンガ＋ツタ） ---------- */
 .story {
   background-color: #f6e6e0;

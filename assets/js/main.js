@@ -114,7 +114,8 @@
     'ハイスコア', 'おにごっこ', 'リトライ', 'ステージ', 'クリア', 'メイナ', 'オババ', 'キャラクター', 'カメラアングル',
     'ストーリーパート', 'ストーリー', 'コントローラー', 'キーボード', 'ポーズメニュー', 'あそびかた', 'ゲーム',
     'マンガ', '庭園迷路', 'インディーゲーム', 'クレアクラン', 'カミエナ', 'ボイスコミック', 'アクション',
-    'スピード', 'シーン', '第1話', '実況', '配信者', 'ガーデンハント', '再生リスト', 'ディレクター', 'プロデューサー', 'キャスト', 'スタッフ', 'メディア'
+    'スピード', 'シーン', '第1話', '実況', '配信者', 'ガーデンハント', '再生リスト', 'ディレクター', 'プロデューサー', 'キャスト', 'スタッフ', 'メディア',
+    'クリエイター', 'セレクション', '海外出展', '国家会展中心（上海）'
   ].sort(function (a, b) { return b.length - a.length; });
   var JA_RE = new RegExp('(' + JA_TERMS.map(function (s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }).join('|') + ')', 'g');
   var SKIP_SELECTOR = '.ib, .nw, script, style, svg, noscript, .ticker, .wordmark, [lang]:not([lang="ja"]):not(html)';
@@ -178,13 +179,14 @@
     });
 
     var shotLabel = t(code, 'ui.screenshot') || 'Screenshot {n}';
-    $$('[data-gallery] img').forEach(function (img, i) { img.alt = format(shotLabel, { n: i + 1 }); });
+    $$('[data-gallery="shots"] img').forEach(function (img, i) { img.alt = format(shotLabel, { n: i + 1 }); });
 
     document.title = t(code, 'meta.title');
     if (metaDesc) metaDesc.setAttribute('content', t(code, 'meta.description'));
     if (ogLocale && info.og) ogLocale.setAttribute('content', info.og);
 
     $$('.js-steam-link').forEach(function (a) { a.href = STEAM_URL + '?l=' + info.steam; });
+    $$('[data-steam-href]').forEach(function (a) { a.href = a.getAttribute('data-steam-href') + '?l=' + info.steam; });
 
     var current = $('[data-lang-current]');
     if (current) current.textContent = info.label;
@@ -515,14 +517,23 @@
     els.forEach(function (el) { io.observe(el); });
   }
 
-  /* ---------------- スクリーンショット拡大 ---------------- */
+  /* ---------------- 期間限定の表示（セールなど。data-until を過ぎたら出さない） ---------------- */
+
+  function setupTimed() {
+    var now = Date.now();
+    $$('[data-until]').forEach(function (el) {
+      el.hidden = !(Date.parse(el.getAttribute('data-until')) > now);
+    });
+  }
+
+  /* ---------------- 画像拡大（スクリーンショット／イベント写真） ---------------- */
 
   function setupLightbox() {
     var dialog = $('[data-lightbox]');
-    var buttons = $$('[data-gallery] button');
-    if (!buttons.length) return;
+    var all = $$('[data-gallery] button');
+    if (!all.length) return;
     if (!dialog || typeof dialog.showModal !== 'function') {
-      buttons.forEach(function (b) {
+      all.forEach(function (b) {
         b.addEventListener('click', function () { window.open(b.getAttribute('data-full'), '_blank', 'noopener'); });
       });
       return;
@@ -530,6 +541,7 @@
     var img = $('[data-lightbox-img]', dialog);
     var count = $('[data-lightbox-count]', dialog);
     var index = 0;
+    var buttons = all;
 
     function show(i) {
       index = (i + buttons.length) % buttons.length;
@@ -541,8 +553,13 @@
       next.src = buttons[(index + 1) % buttons.length].getAttribute('data-full');
     }
 
-    buttons.forEach(function (b, i) {
-      b.addEventListener('click', function () { show(i); if (!dialog.open) dialog.showModal(); });
+    // 同じギャラリー（スクリーンショット／イベント写真）の中だけで前後に送る
+    all.forEach(function (b) {
+      b.addEventListener('click', function () {
+        buttons = $$('button', b.closest('[data-gallery]'));
+        show(buttons.indexOf(b));
+        if (!dialog.open) dialog.showModal();
+      });
     });
     $('[data-lightbox-prev]', dialog).addEventListener('click', function () { show(index - 1); });
     $('[data-lightbox-next]', dialog).addEventListener('click', function () { show(index + 1); });
@@ -579,5 +596,6 @@
   setupMenu();
   setupMoreLists();
   setupReveal();
+  setupTimed();
   setupLightbox();
 })();
