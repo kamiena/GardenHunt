@@ -132,6 +132,11 @@ GitHub Pages の場合：リポジトリの **Settings → Pages** で、公開�
 
 > SNS でシェアしたときのサムネイル（キービジュアル）は `index.html` の `og:image` / `twitter:image` で指定しています（公開URL `https://kamiena.github.io/GardenHunt/` の絶対パス）。独自ドメインなどに移す場合は、ここの URL も書き換えてください。
 
+## Google 検索への登録
+
+- `sitemap.xml` … Google Search Console に送信するサイトマップ（`https://kamiena.github.io/GardenHunt/sitemap.xml`）。
+- Search Console では「URL プレフィックス」で `https://kamiena.github.io/GardenHunt/` を登録します。所有権の確認用の `<meta name="google-site-verification" …>` は `index.html` の `<head>` に入れます。
+
 ローカルで確認する場合：
 
 ```sh
