@@ -92,6 +92,7 @@ tools/check-i18n.mjs    … 翻訳の抜け漏れチェック
 
 「実況プレイ動画」セクション（`index.html` の `#letsplay`）に、YouTube の再生リスト「【実況まとめ】ガーデンハント」の動画を並べています（最初の6本を表示し、残りは「すべての動画を見る」で開きます）。
 再生リストに動画が増えたら、`.lp-list` に `<li>` を追加してください（サムネイルは YouTube のものを表示しています）。
+再生リスト外の実況（他チャンネルの動画・ショート、Twitch のクリップ）も、再生リスト分のあとに同じ形で並べています。Twitch のクリップはサムネイルを `assets/img/letsplay/` に保存し、アイコンを `#i-twitch` にしています（Twitch の画像URLは変わることがあるため）。
 
 ```html
 <li><a class="lp-card" href="https://www.youtube.com/watch?v=動画ID" target="_blank" rel="noopener" lang="ja"><span class="lp-card__thumb"><img src="https://i.ytimg.com/vi/動画ID/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt=""><svg class="icon lp-card__play" aria-hidden="true"><use href="#i-youtube"/></svg></span><span class="lp-card__title">動画タイトル</span><span class="lp-card__ch">チャンネル名</span></a></li>
