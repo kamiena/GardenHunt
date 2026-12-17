@@ -117,6 +117,7 @@
     <symbol id="i-heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round" d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.3a4.3 4.3 0 0 1 7.5 2.5C19.5 15.4 12 20 12 20z"/></symbol>
     <symbol id="i-image" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="3"/><circle cx="9" cy="10" r="1.8"/><path d="M21 16l-5-5-8.5 8.5"/></g></symbol>
     <symbol id="i-news" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4.5h11a1 1 0 0 1 1 1V19a1.5 1.5 0 0 0 3 0V9h-3"/><path d="M5 4.5a1 1 0 0 0-1 1V18a1.5 1.5 0 0 0 1.5 1.5H18.5"/><path d="M7.5 8.5h6M7.5 12h6M7.5 15.5h4"/></g></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round" d="M13.5 2.8L5 13.5h6l-1 7.7 8.5-10.7h-6z"/></symbol>
     <symbol id="i-flag" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4"/><path d="M5 4.5c2.2-1.2 4.4-1.2 6.6 0s4.4 1.2 6.9 0v9c-2.5 1.2-4.7 1.2-6.9 0s-4.4-1.2-6.6 0"/></g></symbol>
     <symbol id="i-info" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.1"/></g></symbol>
   </svg>
@@ -163,6 +164,7 @@
         </button>
       </div>
       <nav aria-label="Menu">
+        <a class="menu__topic menu__topic--new" href="#newgame"><svg class="icon" aria-hidden="true"><use href="#i-bolt"/></svg><span class="menu__en">NEW GAME</span><span data-i18n="nav.newgame">新作『ガーデンダッシュ』</span></a>
         <a class="menu__topic" href="#event"><svg class="icon" aria-hidden="true"><use href="#i-flag"/></svg><span class="menu__en">EVENT</span><span data-i18n="nav.event">WePlay Expo 2026 出展</span></a>
         <ul class="menu__grid">
           <li><a href="#movie"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg><span class="menu__en">MOVIE</span><span data-i18n="nav.movie">ムービー</span></a></li>
@@ -208,12 +210,18 @@
           <span data-i18n="ticker.3">日本語フルボイス／9言語対応</span>
           <span data-i18n="ticker.4">ボイスコミック第1話 公開中</span>
           <span data-i18n="ticker.5">初の海外出展！中国・上海「WePlay Expo 2026」出展</span>
+          <span data-i18n="ticker.6">新作『ガーデンダッシュ』開発中！</span>
         </div>
       </div>
 
       <div class="topic">
+        <a class="topic__link" href="#newgame">
+          <span class="topic__label topic__label--new">NEW GAME</span>
+          <span class="topic__text" data-i18n-html="topic.newgame"><span class="ib">スピンオフ新作</span><span class="ib">『ガーデンダッシュ』</span><span class="ib">開発中！</span></span>
+          <svg class="icon icon--sm topic__arrow" aria-hidden="true"><use href="#i-next"/></svg>
+        </a>
         <a class="topic__link" href="#event">
-          <span class="topic__label">TOPICS</span>
+          <span class="topic__label">EVENT</span>
           <span class="topic__text" data-i18n-html="topic.text"><span class="ib">初の海外出展！</span><span class="ib">中国・上海「WePlay Expo 2026」に</span><span class="ib">出展しました</span></span>
           <svg class="icon icon--sm topic__arrow" aria-hidden="true"><use href="#i-next"/></svg>
         </a>
@@ -387,7 +395,7 @@
             <dl class="event-card__facts">
               <div><dt data-i18n="event.dateLabel">会期</dt><dd data-i18n-html="event.date"><span class="ib">2026年11月21日（土）・</span><span class="ib">22日（日）</span></dd></div>
               <div><dt data-i18n="event.venueLabel">会場</dt><dd data-i18n="event.venue">国家会展中心（上海）</dd></div>
-              <div><dt data-i18n="event.boothLabel">出展</dt><dd data-i18n-html="event.booth"><span class="ib">404 Not Found（東京・渋谷）の</span><span class="ib">セレクションに選出</span></dd></div>
+              <div><dt data-i18n="event.boothLabel">出展</dt><dd data-i18n-html="event.booth"><span class="ib">404 Not Found（東京・渋谷）の</span><span class="ib">セレクション枠</span><span class="ib">（ブース S02-25）</span></dd></div>
             </dl>
             <p class="event-card__text" data-i18n-html="event.text">東京・渋谷を拠点にインディーゲームクリエイターの活動を支援する「404 Not Found」のセレクションに選出いただき、出展が実現しました。会場では本当にたくさんの方に遊んでいただき、国や言語を越えて『ガーデンハント』を楽しんでくださる姿を、目の前で見ることができました。</p>
             <div class="event-card__links">
@@ -402,6 +410,40 @@
             </div>
           </div>
         </article>
+
+        <div class="event-report reveal">
+          <h3 class="event-report__title" data-i18n="event.rp.title">会場レポート</h3>
+          <ul class="event-report__list">
+            <li class="event-report__item">
+              <span class="event-report__icon" aria-hidden="true"><svg class="icon"><use href="#i-pad"/></svg></span>
+              <div>
+                <p class="event-report__head" data-i18n-html="event.rp1.t"><span class="ib">現地の方に</span><span class="ib">たくさん遊んでいただきました</span></p>
+                <p class="event-report__text" data-i18n-html="event.rp1.d">開場前から長蛇の列ができる熱気のなか、『ガーデンハント』のブースも、ほとんど常に誰かが遊んでくれている状態に。中国語に対応した試遊版を、2日間たくさんの方に楽しんでいただきました。</p>
+              </div>
+            </li>
+            <li class="event-report__item">
+              <span class="event-report__icon" aria-hidden="true"><svg class="icon"><use href="#i-star"/></svg></span>
+              <div>
+                <p class="event-report__head" data-i18n-html="event.rp2.t"><span class="ib">『ガーデンハント』を</span><span class="ib">知っている方も</span><span class="ib">来てくれました</span></p>
+                <p class="event-report__text" data-i18n-html="event.rp2.d">すでに『ガーデンハント』を知っていて、ブースを訪ねてくださる方も。Steam を通じて、海の向こうにも作品が届いていることを実感できました。</p>
+              </div>
+            </li>
+            <li class="event-report__item">
+              <span class="event-report__icon" aria-hidden="true"><svg class="icon"><use href="#i-heart"/></svg></span>
+              <div>
+                <p class="event-report__head" data-i18n-html="event.rp3.t"><span class="ib">キャラクターを</span><span class="ib">可愛がってもらえました</span></p>
+                <p class="event-report__text" data-i18n-html="event.rp3.d">キャラクターたちをとても可愛がっていただき、「ぬいぐるみが欲しい！」という声もいただきました。</p>
+              </div>
+            </li>
+          </ul>
+          <p class="event-report__more">
+            <span data-i18n="event.rp.more">出展の詳しいレポートは、カミエナのポートフォリオで公開予定です。</span>
+            <a class="text-link" href="https://kamiena.github.io/portfolio/" target="_blank" rel="noopener">
+              <span data-i18n="event.rp.portfolio">カミエナのポートフォリオ</span>
+              <svg class="icon icon--sm" aria-hidden="true"><use href="#i-ext"/></svg>
+            </a>
+          </p>
+        </div>
 
         <div class="event-sale reveal" data-until="2026-12-01T03:00:00+09:00" hidden>
           <p class="event-sale__off">80<small>% OFF</small></p>
@@ -740,6 +782,64 @@
             <li><a href="https://www.metacritic.com/game/garden-hunt/" target="_blank" rel="noopener">Metacritic<svg class="icon icon--sm" aria-hidden="true"><use href="#i-ext"/></svg></a></li>
           </ul>
         </div>
+      </div>
+    </section>
+
+    <!-- ========== 開発中の新作（ガーデンダッシュ） ========== -->
+    <section class="section newgame" id="newgame" aria-labelledby="newgame-title">
+      <span class="bubble" style="--x:5%;--y:10%;--s:20px;--d:.3s" aria-hidden="true"></span>
+      <span class="bubble" style="--x:93%;--y:20%;--s:28px;--d:1.4s" aria-hidden="true"></span>
+      <span class="bubble" style="--x:90%;--y:86%;--s:14px;--d:2.4s" aria-hidden="true"></span>
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="sec-eyebrow" aria-hidden="true">NEW GAME</p>
+          <h2 class="sec-title" id="newgame-title" data-i18n="ng.title">開発中の新作</h2>
+        </header>
+
+        <article class="ng-card reveal">
+          <div class="ng-card__head">
+            <p class="event-card__badges">
+              <span class="event-badge event-badge--hot" data-i18n="ng.badge1">開発中</span>
+              <span class="event-badge" data-i18n="ng.badge2">『ガーデンハント』スピンオフ</span>
+            </p>
+            <h3 class="ng-card__name">
+              <span class="wordmark ng-card__logo" lang="en"><span class="wordmark__a">Garden</span><span class="wordmark__b">Dash</span></span>
+              <span class="ng-card__ja" data-i18n="ng.name">ガーデンダッシュ</span>
+            </h3>
+            <p class="ng-card__catch" data-i18n-html="ng.catch"><span class="ib">ナメツムリ村のお祭りで、</span><span class="ib">8人でかけっこ勝負！</span></p>
+          </div>
+
+          <!-- スクリーンショットは届きしだい、ここに追加します -->
+
+          <p class="ng-card__story" data-i18n-html="ng.story">ロリディウムスライムの騒ぎが解決したナメツムリ村で、お祭りが開かれることに！ 目玉は、8人で走るかけっこレース。いちばん早くゴールした人の勝ちです。</p>
+
+          <ul class="ng-points">
+            <li class="ng-point">
+              <span class="ng-point__icon" aria-hidden="true"><svg class="icon"><use href="#i-flag"/></svg></span>
+              <p class="ng-point__title" data-i18n="ng.p1.t">8人でかけっこレース</p>
+              <p class="ng-point__text" data-i18n-html="ng.p1.d">8人がいっせいにスタート！ いちばん早くゴールした人の勝ちです。</p>
+            </li>
+            <li class="ng-point">
+              <span class="ng-point__icon" aria-hidden="true"><svg class="icon"><use href="#i-drop"/></svg></span>
+              <p class="ng-point__title" data-i18n="ng.p2.t">ヌメヌメシステムは健在</p>
+              <p class="ng-point__text" data-i18n-html="ng.p2.d">誰かが走ったあとのヌメリ道を通ると、ヌメヌメゲージが回復したり、速く進めたり。</p>
+            </li>
+            <li class="ng-point ng-point--new">
+              <span class="ng-point__tag">NEW</span>
+              <span class="ng-point__icon" aria-hidden="true"><svg class="icon"><use href="#i-bag"/></svg></span>
+              <p class="ng-point__title" data-i18n="ng.p3.t">スライムで回復か、攻撃か</p>
+              <p class="ng-point__text" data-i18n-html="ng.p3.d">捕まえたスライムはカバンの中へ。そのスライムで水分を回復するか、カバンごと投げて相手にぶつけ、クラッシュさせるか。使い道で戦略が分かれます！</p>
+            </li>
+          </ul>
+
+          <p class="ng-card__note">
+            <span data-i18n="ng.note">発売時期・対応プラットフォームなどは、決まりしだいお知らせします。</span>
+            <a class="text-link" href="https://x.com/KamiEna_Game" target="_blank" rel="noopener">
+              <svg class="icon icon--sm" aria-hidden="true"><use href="#i-x"/></svg>
+              <span data-i18n="ng.follow">最新情報はカミエナの X で</span>
+            </a>
+          </p>
+        </article>
       </div>
     </section>
 
