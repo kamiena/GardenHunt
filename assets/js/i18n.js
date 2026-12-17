@@ -31,6 +31,12 @@ window.GH_I18N = {
 
     /* ================= English ================= */
     "en": {
+      "ng.wip": "WIP",
+      "ng.img1.cap": "Key visual (work-in-progress sketch)",
+      "ng.img2.cap": "Race screen (in development)",
+      "ng.img1.alt": "Work-in-progress rough sketch of the Garden Dash key visual: Meina running with the slimes",
+      "ng.img2.alt": "In-development Garden Dash race screen: slugnails running on a course covered in Numeri Trails",
+      "ng.wipNote": "* Work-in-progress screens and sketches. Content is subject to change.",
       "ticker.6": "New game Garden Dash in development!",
       "topic.newgame": "A Garden Hunt spin-off: our new game Garden Dash is in development!",
       "nav.newgame": "New game: Garden Dash",
@@ -52,7 +58,7 @@ window.GH_I18N = {
       "ng.p1.t": "An 8-runner footrace",
       "ng.p1.d": "Eight runners start all at once. The first to cross the finish line wins!",
       "ng.p2.t": "NumeNume is back",
-      "ng.p2.d": "Run along the Numeri Trails others leave behind to refill your NumeNume Gauge and pick up speed.",
+      "ng.p2.d": "Run along the Numeri Trails others leave behind to refill your Numeri Gauge and pick up speed.",
       "ng.p3.t": "Slimes: heal or attack?",
       "ng.p3.d": "Slimes you catch go into your bag. Use them to restore moisture, or throw the whole bag at a rival to make them crash. How you use them shapes your strategy!",
       "ng.note": "Release timing and platforms will be announced as soon as they're decided.",
@@ -243,6 +249,12 @@ window.GH_I18N = {
 
     /* ================= 简体中文 ================= */
     "zh-Hans": {
+      "ng.wip": "开发中",
+      "ng.img1.cap": "主视觉（制作中的草稿）",
+      "ng.img2.cap": "开发中的比赛画面",
+      "ng.img1.alt": "《Garden Dash》制作中的主视觉草稿：奔跑的 Meina 和史莱姆们",
+      "ng.img2.alt": "《Garden Dash》开发中的比赛画面：在留有 Numeri Trails 的赛道上奔跑的滑蜗们",
+      "ng.wipNote": "※ 均为开发中的画面与草稿，内容可能会有变更。",
       "ticker.6": "新作《Garden Dash》开发中！",
       "topic.newgame": "《花园狩猎》的衍生作品——新作《Garden Dash》正在开发中！",
       "nav.newgame": "新作《Garden Dash》",
@@ -264,7 +276,7 @@ window.GH_I18N = {
       "ng.p1.t": "8人赛跑",
       "ng.p1.d": "8名选手同时起跑！最先到达终点的人获胜。",
       "ng.p2.t": "NumeNume 系统依旧健在",
-      "ng.p2.d": "沿着别人跑过后留下的 Numeri Trails 前进，就能恢复 NumeNume 槽，还能跑得更快。",
+      "ng.p2.d": "沿着别人跑过后留下的 Numeri Trails 前进，就能恢复 Numeri 槽，还能跑得更快。",
       "ng.p3.t": "史莱姆：用来恢复，还是攻击？",
       "ng.p3.d": "抓到的史莱姆会放进背包。是用它来恢复水分，还是连背包一起扔向对手、让对方撞翻？不同的用法，决定不同的战略！",
       "ng.note": "发售时间、对应平台等信息确定后将另行公布。",
@@ -455,6 +467,12 @@ window.GH_I18N = {
 
     /* ================= 繁體中文 ================= */
     "zh-Hant": {
+      "ng.wip": "開發中",
+      "ng.img1.cap": "主視覺（製作中的草稿）",
+      "ng.img2.cap": "開發中的比賽畫面",
+      "ng.img1.alt": "《Garden Dash》製作中的主視覺草稿：奔跑的 Meina 和史萊姆們",
+      "ng.img2.alt": "《Garden Dash》開發中的比賽畫面：在留有 Numeri Trails 的賽道上奔跑的滑蝸們",
+      "ng.wipNote": "※ 皆為開發中的畫面與草稿，內容可能會有變更。",
       "ticker.6": "新作《Garden Dash》開發中！",
       "topic.newgame": "《花園狩獵》的衍生作品——新作《Garden Dash》正在開發中！",
       "nav.newgame": "新作《Garden Dash》",
@@ -476,7 +494,7 @@ window.GH_I18N = {
       "ng.p1.t": "8人賽跑",
       "ng.p1.d": "8名選手同時起跑！最先抵達終點的人獲勝。",
       "ng.p2.t": "NumeNume 系統依舊健在",
-      "ng.p2.d": "沿著別人跑過後留下的 Numeri Trails 前進，就能恢復 NumeNume 量表，還能跑得更快。",
+      "ng.p2.d": "沿著別人跑過後留下的 Numeri Trails 前進，就能恢復 Numeri 量表，還能跑得更快。",
       "ng.p3.t": "史萊姆：用來恢復，還是攻擊？",
       "ng.p3.d": "抓到的史萊姆會放進背包。是用它來恢復水分，還是連背包一起丟向對手、讓對方撞翻？不同的用法，決定不同的戰略！",
       "ng.note": "發售時間、對應平台等資訊確定後將另行公布。",
@@ -667,6 +685,12 @@ window.GH_I18N = {
 
     /* ================= 한국어 ================= */
     "ko": {
+      "ng.wip": "개발 중",
+      "ng.img1.cap": "키 비주얼(제작 중인 러프)",
+      "ng.img2.cap": "개발 중인 레이스 화면",
+      "ng.img1.alt": "『Garden Dash』 제작 중인 키 비주얼 러프. 달리는 메이나와 슬라임들",
+      "ng.img2.alt": "『Garden Dash』 개발 중인 레이스 화면. Numeri Trails가 남은 코스를 달리는 달팽이들",
+      "ng.wipNote": "※ 개발 중인 화면과 러프입니다. 내용은 변경될 수 있습니다.",
       "ticker.6": "신작 『Garden Dash』 개발 중!",
       "topic.newgame": "『가든 헌트』의 스핀오프, 신작 『Garden Dash』 개발 중!",
       "nav.newgame": "신작 『Garden Dash』",
@@ -688,7 +712,7 @@ window.GH_I18N = {
       "ng.p1.t": "8명이 달리는 레이스",
       "ng.p1.d": "8명이 일제히 출발! 가장 먼저 골인한 사람이 승리합니다.",
       "ng.p2.t": "NumeNume 시스템은 그대로",
-      "ng.p2.d": "누군가 달리고 지나간 Numeri Trails를 지나가면 NumeNume 게이지가 회복되거나 더 빨리 달릴 수 있습니다.",
+      "ng.p2.d": "누군가 달리고 지나간 Numeri Trails를 지나가면 Numeri 게이지가 회복되거나 더 빨리 달릴 수 있습니다.",
       "ng.p3.t": "슬라임으로 회복할까, 공격할까",
       "ng.p3.d": "잡은 슬라임은 가방 속으로. 그 슬라임으로 수분을 회복할지, 가방째 던져 상대에게 부딪혀 넘어뜨릴지. 사용법에 따라 전략이 달라집니다!",
       "ng.note": "발매 시기와 플랫폼 등은 정해지는 대로 알려 드리겠습니다.",
@@ -879,6 +903,12 @@ window.GH_I18N = {
 
     /* ================= Français ================= */
     "fr": {
+      "ng.wip": "En cours",
+      "ng.img1.cap": "Visuel principal (croquis en cours)",
+      "ng.img2.cap": "Écran de course (en développement)",
+      "ng.img1.alt": "Croquis en cours du visuel principal de Garden Dash : Meina qui court avec les slimes",
+      "ng.img2.alt": "Écran de course de Garden Dash en développement : des slugnails courent sur une piste couverte de Numeri Trails",
+      "ng.wipNote": "* Écrans et croquis en cours de développement. Le contenu peut changer.",
       "ticker.6": "Nouveau jeu Garden Dash en développement !",
       "topic.newgame": "Un spin-off de Garden Hunt : notre nouveau jeu Garden Dash est en développement !",
       "nav.newgame": "Nouveau jeu : Garden Dash",
@@ -900,7 +930,7 @@ window.GH_I18N = {
       "ng.p1.t": "Une course à huit",
       "ng.p1.d": "Huit coureurs s'élancent en même temps. Le premier arrivé gagne !",
       "ng.p2.t": "Le NumeNume est de retour",
-      "ng.p2.d": "Passez sur les Numeri Trails laissées par les autres pour recharger votre jauge NumeNume et prendre de la vitesse.",
+      "ng.p2.d": "Passez sur les Numeri Trails laissées par les autres pour recharger votre jauge Numeri et prendre de la vitesse.",
       "ng.p3.t": "Les slimes : soin ou attaque ?",
       "ng.p3.d": "Les slimes capturés vont dans votre sac. Utilisez-les pour récupérer de l'humidité, ou lancez tout le sac sur un rival pour le faire chuter. Votre stratégie dépend de l'usage que vous en faites !",
       "ng.note": "La date de sortie et les plateformes seront annoncées dès qu'elles seront décidées.",
@@ -1091,6 +1121,12 @@ window.GH_I18N = {
 
     /* ================= Deutsch ================= */
     "de": {
+      "ng.wip": "In Arbeit",
+      "ng.img1.cap": "Key Visual (Skizze, in Arbeit)",
+      "ng.img2.cap": "Rennbildschirm (in Entwicklung)",
+      "ng.img1.alt": "Skizze des Garden-Dash-Key-Visuals in Arbeit: Meina rennt mit den Slimes",
+      "ng.img2.alt": "Rennbildschirm von Garden Dash in Entwicklung: Slugnails laufen auf einer Strecke voller Numeri Trails",
+      "ng.wipNote": "* Bildschirme und Skizzen aus der Entwicklung. Änderungen vorbehalten.",
       "ticker.6": "Neues Spiel Garden Dash in Entwicklung!",
       "topic.newgame": "Ein Garden-Hunt-Spin-off: Unser neues Spiel Garden Dash ist in Entwicklung!",
       "nav.newgame": "Neues Spiel: Garden Dash",
@@ -1112,7 +1148,7 @@ window.GH_I18N = {
       "ng.p1.t": "Wettlauf mit 8 Läufern",
       "ng.p1.d": "Acht Läufer starten gleichzeitig. Wer zuerst die Ziellinie überquert, gewinnt!",
       "ng.p2.t": "NumeNume ist zurück",
-      "ng.p2.d": "Lauf über die Numeri Trails, die andere hinterlassen, um deine NumeNume-Leiste aufzufüllen und schneller zu werden.",
+      "ng.p2.d": "Lauf über die Numeri Trails, die andere hinterlassen, um deine Numeri-Leiste aufzufüllen und schneller zu werden.",
       "ng.p3.t": "Slimes: heilen oder angreifen?",
       "ng.p3.d": "Gefangene Slimes landen in deiner Tasche. Nutze sie, um Feuchtigkeit aufzufüllen – oder wirf die ganze Tasche auf einen Gegner, damit er stürzt. Wie du sie einsetzt, bestimmt deine Strategie!",
       "ng.note": "Erscheinungstermin und Plattformen geben wir bekannt, sobald sie feststehen.",
@@ -1303,6 +1339,12 @@ window.GH_I18N = {
 
     /* ================= Español ================= */
     "es": {
+      "ng.wip": "En desarrollo",
+      "ng.img1.cap": "Visual principal (boceto en proceso)",
+      "ng.img2.cap": "Pantalla de carrera (en desarrollo)",
+      "ng.img1.alt": "Boceto en proceso del visual principal de Garden Dash: Meina corriendo con los slimes",
+      "ng.img2.alt": "Pantalla de carrera de Garden Dash en desarrollo: slugnails corriendo por una pista llena de Numeri Trails",
+      "ng.wipNote": "* Pantallas y bocetos en desarrollo. El contenido puede cambiar.",
       "ticker.6": "¡Nuevo juego Garden Dash en desarrollo!",
       "topic.newgame": "Un spin-off de Garden Hunt: ¡nuestro nuevo juego Garden Dash está en desarrollo!",
       "nav.newgame": "Nuevo juego: Garden Dash",
@@ -1324,7 +1366,7 @@ window.GH_I18N = {
       "ng.p1.t": "Carrera de 8 corredores",
       "ng.p1.d": "Ocho corredores salen a la vez. ¡Gana el primero en cruzar la meta!",
       "ng.p2.t": "El NumeNume sigue ahí",
-      "ng.p2.d": "Pasa por los Numeri Trails que dejan los demás para recargar tu barra NumeNume y ganar velocidad.",
+      "ng.p2.d": "Pasa por los Numeri Trails que dejan los demás para recargar tu barra Numeri y ganar velocidad.",
       "ng.p3.t": "Slimes: ¿curar o atacar?",
       "ng.p3.d": "Los slimes que atrapas van a tu bolsa. Úsalos para recuperar humedad o lanza la bolsa entera contra un rival para hacerlo chocar. ¡Tu estrategia depende de cómo los uses!",
       "ng.note": "La fecha de lanzamiento y las plataformas se anunciarán en cuanto estén decididas.",
@@ -1515,6 +1557,12 @@ window.GH_I18N = {
 
     /* ================= Italiano ================= */
     "it": {
+      "ng.wip": "In sviluppo",
+      "ng.img1.cap": "Key visual (bozza in lavorazione)",
+      "ng.img2.cap": "Schermata di gara (in sviluppo)",
+      "ng.img1.alt": "Bozza in lavorazione del key visual di Garden Dash: Meina che corre con gli slime",
+      "ng.img2.alt": "Schermata di gara di Garden Dash in sviluppo: slugnail che corrono su un percorso pieno di Numeri Trails",
+      "ng.wipNote": "* Schermate e bozze in fase di sviluppo. I contenuti potrebbero cambiare.",
       "ticker.6": "Nuovo gioco Garden Dash in sviluppo!",
       "topic.newgame": "Uno spin-off di Garden Hunt: il nostro nuovo gioco Garden Dash è in sviluppo!",
       "nav.newgame": "Nuovo gioco: Garden Dash",
@@ -1536,7 +1584,7 @@ window.GH_I18N = {
       "ng.p1.t": "Corsa a 8",
       "ng.p1.d": "Otto corridori partono insieme. Vince chi taglia per primo il traguardo!",
       "ng.p2.t": "Il NumeNume è tornato",
-      "ng.p2.d": "Passa sulle Numeri Trails lasciate dagli altri per ricaricare la barra NumeNume e andare più veloce.",
+      "ng.p2.d": "Passa sulle Numeri Trails lasciate dagli altri per ricaricare la barra Numeri e andare più veloce.",
       "ng.p3.t": "Slime: cura o attacco?",
       "ng.p3.d": "Gli slime catturati finiscono nella borsa. Usali per recuperare umidità, oppure lancia tutta la borsa contro un avversario per farlo cadere. La strategia dipende da come li usi!",
       "ng.note": "Periodo di uscita e piattaforme saranno annunciati appena definiti.",
