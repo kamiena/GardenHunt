@@ -540,6 +540,7 @@
     }
     var img = $('[data-lightbox-img]', dialog);
     var count = $('[data-lightbox-count]', dialog);
+    var note = $('[data-lightbox-note]', dialog);
     var index = 0;
     var buttons = all;
 
@@ -549,6 +550,10 @@
       img.src = b.getAttribute('data-full');
       img.alt = $('img', b).alt;
       count.textContent = (index + 1) + ' / ' + buttons.length;
+      // 開発中の画像など、元の画像に注記があれば拡大表示にも出す
+      var fig = b.closest('figure');
+      var src = fig && $('.ng-media__note', fig);
+      if (note) { note.textContent = src ? src.textContent : ''; note.hidden = !src; }
       var next = new Image();
       next.src = buttons[(index + 1) % buttons.length].getAttribute('data-full');
     }

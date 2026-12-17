@@ -1102,6 +1102,12 @@ kbd {
 .lightbox::backdrop { background: rgba(40, 46, 90, .5); }
 .lightbox__inner { position: relative; width: 100%; height: 100%; display: grid; place-items: center; padding: 64px 72px; }
 .lightbox__img { max-width: 100%; max-height: 100%; width: auto; height: auto; border-radius: 12px; box-shadow: 0 20px 60px rgba(0, 0, 0, .4); }
+.lightbox__note {
+  position: absolute; left: 50%; top: 22px; transform: translateX(-50%);
+  max-width: calc(100% - 140px); padding: 4px 14px; border-radius: 999px;
+  background: rgba(255, 255, 255, .16); color: #fff; font-size: .82rem; font-weight: 700; text-align: center;
+}
+.lightbox__note[hidden] { display: none; }
 .lightbox__count { position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); color: #fff; font-family: var(--font-display); }
 .lightbox__btn {
   position: absolute; width: 50px; height: 50px; border-radius: 50%;
@@ -1188,4 +1194,4 @@ html:not([lang="ja"]) .ng-card__ja { display: none; }
   font-weight: 700; font-size: .72rem; line-height: 1.6;
 }
 .ng-media__cap { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 8px; font-weight: 700; font-size: .86rem; color: var(--ink-700); }
-.ng-media__note { margin-top: -8px; text-align: center; font-size: .78rem; color: var(--ink-500); }
+.ng-media__note { margin-top: -4px; text-align: center; font-size: .78rem; line-height: 1.5; color: var(--ink-500); }

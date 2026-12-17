@@ -31,12 +31,12 @@ window.GH_I18N = {
 
     /* ================= English ================= */
     "en": {
+      "ng.imgNote": "* In-development image",
       "ng.wip": "WIP",
       "ng.img1.cap": "Key visual (work-in-progress sketch)",
       "ng.img2.cap": "Race screen (in development)",
       "ng.img1.alt": "Work-in-progress rough sketch of the Garden Dash key visual: Meina running with the slimes",
       "ng.img2.alt": "In-development Garden Dash race screen: slugnails running on a course covered in Numeri Trails",
-      "ng.wipNote": "* Work-in-progress screens and sketches. Content is subject to change.",
       "ticker.6": "New game Garden Dash in development!",
       "topic.newgame": "A Garden Hunt spin-off: our new game Garden Dash is in development!",
       "nav.newgame": "New game: Garden Dash",
@@ -249,12 +249,12 @@ window.GH_I18N = {
 
     /* ================= 简体中文 ================= */
     "zh-Hans": {
+      "ng.imgNote": "※ 开发中的画面",
       "ng.wip": "开发中",
       "ng.img1.cap": "主视觉（制作中的草稿）",
       "ng.img2.cap": "开发中的比赛画面",
       "ng.img1.alt": "《Garden Dash》制作中的主视觉草稿：奔跑的 Meina 和史莱姆们",
       "ng.img2.alt": "《Garden Dash》开发中的比赛画面：在留有 Numeri Trails 的赛道上奔跑的滑蜗们",
-      "ng.wipNote": "※ 均为开发中的画面与草稿，内容可能会有变更。",
       "ticker.6": "新作《Garden Dash》开发中！",
       "topic.newgame": "《花园狩猎》的衍生作品——新作《Garden Dash》正在开发中！",
       "nav.newgame": "新作《Garden Dash》",
@@ -467,12 +467,12 @@ window.GH_I18N = {
 
     /* ================= 繁體中文 ================= */
     "zh-Hant": {
+      "ng.imgNote": "※ 開發中的畫面",
       "ng.wip": "開發中",
       "ng.img1.cap": "主視覺（製作中的草稿）",
       "ng.img2.cap": "開發中的比賽畫面",
       "ng.img1.alt": "《Garden Dash》製作中的主視覺草稿：奔跑的 Meina 和史萊姆們",
       "ng.img2.alt": "《Garden Dash》開發中的比賽畫面：在留有 Numeri Trails 的賽道上奔跑的滑蝸們",
-      "ng.wipNote": "※ 皆為開發中的畫面與草稿，內容可能會有變更。",
       "ticker.6": "新作《Garden Dash》開發中！",
       "topic.newgame": "《花園狩獵》的衍生作品——新作《Garden Dash》正在開發中！",
       "nav.newgame": "新作《Garden Dash》",
@@ -685,12 +685,12 @@ window.GH_I18N = {
 
     /* ================= 한국어 ================= */
     "ko": {
+      "ng.imgNote": "※ 개발 중인 이미지입니다",
       "ng.wip": "개발 중",
       "ng.img1.cap": "키 비주얼(제작 중인 러프)",
       "ng.img2.cap": "개발 중인 레이스 화면",
       "ng.img1.alt": "『Garden Dash』 제작 중인 키 비주얼 러프. 달리는 메이나와 슬라임들",
       "ng.img2.alt": "『Garden Dash』 개발 중인 레이스 화면. Numeri Trails가 남은 코스를 달리는 달팽이들",
-      "ng.wipNote": "※ 개발 중인 화면과 러프입니다. 내용은 변경될 수 있습니다.",
       "ticker.6": "신작 『Garden Dash』 개발 중!",
       "topic.newgame": "『가든 헌트』의 스핀오프, 신작 『Garden Dash』 개발 중!",
       "nav.newgame": "신작 『Garden Dash』",
@@ -903,12 +903,12 @@ window.GH_I18N = {
 
     /* ================= Français ================= */
     "fr": {
+      "ng.imgNote": "* Image en cours de développement",
       "ng.wip": "En cours",
       "ng.img1.cap": "Visuel principal (croquis en cours)",
       "ng.img2.cap": "Écran de course (en développement)",
       "ng.img1.alt": "Croquis en cours du visuel principal de Garden Dash : Meina qui court avec les slimes",
       "ng.img2.alt": "Écran de course de Garden Dash en développement : des slugnails courent sur une piste couverte de Numeri Trails",
-      "ng.wipNote": "* Écrans et croquis en cours de développement. Le contenu peut changer.",
       "ticker.6": "Nouveau jeu Garden Dash en développement !",
       "topic.newgame": "Un spin-off de Garden Hunt : notre nouveau jeu Garden Dash est en développement !",
       "nav.newgame": "Nouveau jeu : Garden Dash",
@@ -1121,12 +1121,12 @@ window.GH_I18N = {
 
     /* ================= Deutsch ================= */
     "de": {
+      "ng.imgNote": "* Bild aus der Entwicklung",
       "ng.wip": "In Arbeit",
       "ng.img1.cap": "Key Visual (Skizze, in Arbeit)",
       "ng.img2.cap": "Rennbildschirm (in Entwicklung)",
       "ng.img1.alt": "Skizze des Garden-Dash-Key-Visuals in Arbeit: Meina rennt mit den Slimes",
       "ng.img2.alt": "Rennbildschirm von Garden Dash in Entwicklung: Slugnails laufen auf einer Strecke voller Numeri Trails",
-      "ng.wipNote": "* Bildschirme und Skizzen aus der Entwicklung. Änderungen vorbehalten.",
       "ticker.6": "Neues Spiel Garden Dash in Entwicklung!",
       "topic.newgame": "Ein Garden-Hunt-Spin-off: Unser neues Spiel Garden Dash ist in Entwicklung!",
       "nav.newgame": "Neues Spiel: Garden Dash",
@@ -1339,12 +1339,12 @@ window.GH_I18N = {
 
     /* ================= Español ================= */
     "es": {
+      "ng.imgNote": "* Imagen en desarrollo",
       "ng.wip": "En desarrollo",
       "ng.img1.cap": "Visual principal (boceto en proceso)",
       "ng.img2.cap": "Pantalla de carrera (en desarrollo)",
       "ng.img1.alt": "Boceto en proceso del visual principal de Garden Dash: Meina corriendo con los slimes",
       "ng.img2.alt": "Pantalla de carrera de Garden Dash en desarrollo: slugnails corriendo por una pista llena de Numeri Trails",
-      "ng.wipNote": "* Pantallas y bocetos en desarrollo. El contenido puede cambiar.",
       "ticker.6": "¡Nuevo juego Garden Dash en desarrollo!",
       "topic.newgame": "Un spin-off de Garden Hunt: ¡nuestro nuevo juego Garden Dash está en desarrollo!",
       "nav.newgame": "Nuevo juego: Garden Dash",
@@ -1557,12 +1557,12 @@ window.GH_I18N = {
 
     /* ================= Italiano ================= */
     "it": {
+      "ng.imgNote": "* Immagine in fase di sviluppo",
       "ng.wip": "In sviluppo",
       "ng.img1.cap": "Key visual (bozza in lavorazione)",
       "ng.img2.cap": "Schermata di gara (in sviluppo)",
       "ng.img1.alt": "Bozza in lavorazione del key visual di Garden Dash: Meina che corre con gli slime",
       "ng.img2.alt": "Schermata di gara di Garden Dash in sviluppo: slugnail che corrono su un percorso pieno di Numeri Trails",
-      "ng.wipNote": "* Schermate e bozze in fase di sviluppo. I contenuti potrebbero cambiare.",
       "ticker.6": "Nuovo gioco Garden Dash in sviluppo!",
       "topic.newgame": "Uno spin-off di Garden Hunt: il nostro nuovo gioco Garden Dash è in sviluppo!",
       "nav.newgame": "Nuovo gioco: Garden Dash",
