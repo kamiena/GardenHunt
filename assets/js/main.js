@@ -115,7 +115,7 @@
     'ストーリーパート', 'ストーリー', 'コントローラー', 'キーボード', 'ポーズメニュー', 'あそびかた', 'ゲーム',
     'マンガ', '庭園迷路', 'インディーゲーム', 'クレアクラン', 'カミエナ', 'ボイスコミック', 'アクション',
     'スピード', 'シーン', '第1話', '実況', '配信者', 'ガーデンハント', '再生リスト', 'ディレクター', 'プロデューサー', 'キャスト', 'スタッフ', 'メディア',
-    'クリエイター', 'セレクション', '海外出展', '国家会展中心（上海）', 'ガーデンダッシュ', 'ヌメヌメシステム', 'かけっこ', 'カバン', 'ぬいぐるみ', 'ポートフォリオ', '試遊版', 'プラットフォーム', '目玉', 'ヌメリゲージ'
+    'クリエイター', 'セレクション', '海外出展', '国家会展中心（上海）', 'ガーデンダッシュ', 'ヌメヌメシステム', 'かけっこ', 'カバン', 'ぬいぐるみ', 'ポートフォリオ', '試遊版', 'プラットフォーム', '目玉', 'ヌメリゲージ', 'α版ROM', 'パッケージ', '冬コミ'
   ].sort(function (a, b) { return b.length - a.length; });
   var JA_RE = new RegExp('(' + JA_TERMS.map(function (s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }).join('|') + ')', 'g');
   var SKIP_SELECTOR = '.ib, .nw, script, style, svg, noscript, .ticker, .wordmark, [lang]:not([lang="ja"]):not(html)';
@@ -371,6 +371,8 @@
       $$('[data-clone]', track).forEach(function (n) { n.remove(); });
       for (var i = 0; i < 5; i++) {
         originals.forEach(function (o) {
+          var until = o.getAttribute('data-until');
+          if (until && !(Date.parse(until) > Date.now())) return;
           var c = document.createElement('span');
           c.textContent = o.textContent;
           c.setAttribute('data-clone', '');
