@@ -702,6 +702,7 @@ kbd {
 
 /* TOPICS が2件のとき */
 .topic { display: grid; gap: 8px; }
+.topic .topic__link { width: 100%; }
 .topic__label--new { background: linear-gradient(90deg, #8fcdf2, #b5a6f2); }
 .menu__topic--new { background: linear-gradient(90deg, var(--sky-100), var(--lav-100)); border-color: var(--sky-300); }
 .menu__topic--new .icon { color: var(--blue-500); }
@@ -719,7 +720,7 @@ kbd {
 .event-report__list { display: grid; gap: 12px; }
 @media (min-width: 960px) { .event-report__list { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .event-report__item {
-  display: grid; grid-template-columns: 44px 1fr; gap: 8px 12px; align-items: center;
+  display: grid; grid-template-columns: 44px 1fr; gap: 8px 12px; align-items: center; align-content: start;
   padding: 14px 16px; border-radius: var(--radius-md); background: var(--sky-100);
 }
 .event-report__item:nth-child(2) { background: var(--lav-100); }
@@ -743,7 +744,7 @@ kbd {
 .newgame {
   background:
     radial-gradient(rgba(255, 255, 255, .7) 1.3px, transparent 1.6px) 0 0 / 14px 14px,
-    linear-gradient(180deg, var(--butter-100) 0%, #fff6e0 55%, var(--sky-100) 100%);
+    linear-gradient(180deg, var(--pink-50) 0%, var(--butter-100) 18%, #fff6e0 55%, var(--sky-100) 100%);
 }
 .ng-card {
   position: relative; z-index: 1;
@@ -763,7 +764,7 @@ kbd {
 }
 .ng-card__story { font-size: .98rem; line-height: 1.95; max-width: 40em; margin: 0 auto; }
 .ng-points { display: grid; gap: 12px; }
-@media (min-width: 760px) { .ng-points { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 960px) { .ng-points { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .ng-point {
   position: relative;
   padding: 18px 18px 20px; border-radius: var(--radius-md);
