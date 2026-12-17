@@ -31,9 +31,9 @@ window.GH_I18N = {
 
     /* ================= English ================= */
     "en": {
-      "ticker.6": "New game GardenDash in development!",
-      "topic.newgame": "A Garden Hunt spin-off: our new game GardenDash is in development!",
-      "nav.newgame": "New game: GardenDash",
+      "ticker.6": "New game Garden Dash in development!",
+      "topic.newgame": "A Garden Hunt spin-off: our new game Garden Dash is in development!",
+      "nav.newgame": "New game: Garden Dash",
       "event.rp.title": "Show Report",
       "event.rp1.t": "So many local players came to play",
       "event.rp1.d": "The crowd was lining up before the doors even opened, and our booth almost always had someone playing. Lots of people enjoyed the Chinese-language demo over both days.",
@@ -46,7 +46,7 @@ window.GH_I18N = {
       "ng.title": "New Game in Development",
       "ng.badge1": "In development",
       "ng.badge2": "Garden Hunt spin-off",
-      "ng.name": "GardenDash",
+      "ng.name": "Garden Dash",
       "ng.catch": "A footrace for eight at the Slugnail Village festival!",
       "ng.story": "With the Lolidium Slime trouble finally over, Slugnail Village is holding a festival! The main event: a footrace for eight runners. The first one to reach the goal wins.",
       "ng.p1.t": "An 8-runner footrace",
@@ -243,9 +243,9 @@ window.GH_I18N = {
 
     /* ================= 简体中文 ================= */
     "zh-Hans": {
-      "ticker.6": "新作《GardenDash》开发中！",
-      "topic.newgame": "《花园狩猎》的衍生作品——新作《GardenDash》正在开发中！",
-      "nav.newgame": "新作《GardenDash》",
+      "ticker.6": "新作《Garden Dash》开发中！",
+      "topic.newgame": "《花园狩猎》的衍生作品——新作《Garden Dash》正在开发中！",
+      "nav.newgame": "新作《Garden Dash》",
       "event.rp.title": "展会报告",
       "event.rp1.t": "许多当地玩家来体验了游戏",
       "event.rp1.d": "开场前就排起了长队，《花园狩猎》的展位也几乎一直有人在玩。两天里，很多玩家体验了支持中文的试玩版。",
@@ -258,7 +258,7 @@ window.GH_I18N = {
       "ng.title": "开发中的新作",
       "ng.badge1": "开发中",
       "ng.badge2": "《花园狩猎》衍生作品",
-      "ng.name": "GardenDash",
+      "ng.name": "Garden Dash",
       "ng.catch": "在 Slugnail Village 的庆典上，8人赛跑一决胜负！",
       "ng.story": "Lolidium Slime 引发的骚动终于平息，Slugnail Village 要举办庆典啦！重头戏是8人参加的赛跑，最先冲过终点的人获胜。",
       "ng.p1.t": "8人赛跑",
@@ -455,9 +455,9 @@ window.GH_I18N = {
 
     /* ================= 繁體中文 ================= */
     "zh-Hant": {
-      "ticker.6": "新作《GardenDash》開發中！",
-      "topic.newgame": "《花園狩獵》的衍生作品——新作《GardenDash》正在開發中！",
-      "nav.newgame": "新作《GardenDash》",
+      "ticker.6": "新作《Garden Dash》開發中！",
+      "topic.newgame": "《花園狩獵》的衍生作品——新作《Garden Dash》正在開發中！",
+      "nav.newgame": "新作《Garden Dash》",
       "event.rp.title": "展會報告",
       "event.rp1.t": "許多當地玩家來體驗了遊戲",
       "event.rp1.d": "開場前就排起了長龍，《花園狩獵》的攤位也幾乎一直有人在玩。兩天裡，很多玩家體驗了支援中文的試玩版。",
@@ -470,7 +470,7 @@ window.GH_I18N = {
       "ng.title": "開發中的新作",
       "ng.badge1": "開發中",
       "ng.badge2": "《花園狩獵》衍生作品",
-      "ng.name": "GardenDash",
+      "ng.name": "Garden Dash",
       "ng.catch": "在 Slugnail Village 的祭典上，8人賽跑一決勝負！",
       "ng.story": "Lolidium Slime 引發的騷動終於平息，Slugnail Village 要舉辦祭典囉！重頭戲是8人參加的賽跑，最先衝過終點的人獲勝。",
       "ng.p1.t": "8人賽跑",
@@ -667,9 +667,9 @@ window.GH_I18N = {
 
     /* ================= 한국어 ================= */
     "ko": {
-      "ticker.6": "신작 『GardenDash』 개발 중!",
-      "topic.newgame": "『가든 헌트』의 스핀오프, 신작 『GardenDash』 개발 중!",
-      "nav.newgame": "신작 『GardenDash』",
+      "ticker.6": "신작 『Garden Dash』 개발 중!",
+      "topic.newgame": "『가든 헌트』의 스핀오프, 신작 『Garden Dash』 개발 중!",
+      "nav.newgame": "신작 『Garden Dash』",
       "event.rp.title": "현장 리포트",
       "event.rp1.t": "현지 분들이 정말 많이 플레이해 주셨습니다",
       "event.rp1.d": "개장 전부터 긴 줄이 늘어설 만큼 뜨거운 분위기 속에서, 『가든 헌트』 부스도 거의 항상 누군가가 플레이하고 있었습니다. 중국어를 지원하는 체험판을 이틀 동안 많은 분들이 즐겨 주셨습니다.",
@@ -682,7 +682,7 @@ window.GH_I18N = {
       "ng.title": "개발 중인 신작",
       "ng.badge1": "개발 중",
       "ng.badge2": "『가든 헌트』 스핀오프",
-      "ng.name": "GardenDash",
+      "ng.name": "Garden Dash",
       "ng.catch": "Slugnail Village 축제에서 8명이 달리기 승부!",
       "ng.story": "Lolidium Slime 소동이 해결된 Slugnail Village에서 축제가 열립니다! 메인 이벤트는 8명이 달리는 달리기 경주. 가장 먼저 골인한 사람이 승리합니다.",
       "ng.p1.t": "8명이 달리는 레이스",
@@ -879,9 +879,9 @@ window.GH_I18N = {
 
     /* ================= Français ================= */
     "fr": {
-      "ticker.6": "Nouveau jeu GardenDash en développement !",
-      "topic.newgame": "Un spin-off de Garden Hunt : notre nouveau jeu GardenDash est en développement !",
-      "nav.newgame": "Nouveau jeu : GardenDash",
+      "ticker.6": "Nouveau jeu Garden Dash en développement !",
+      "topic.newgame": "Un spin-off de Garden Hunt : notre nouveau jeu Garden Dash est en développement !",
+      "nav.newgame": "Nouveau jeu : Garden Dash",
       "event.rp.title": "Compte rendu du salon",
       "event.rp1.t": "Énormément de joueurs locaux sont venus jouer",
       "event.rp1.d": "La file d'attente s'était formée avant même l'ouverture, et notre stand n'a presque jamais désempli. Beaucoup de monde a profité de la démo en chinois pendant les deux jours.",
@@ -894,7 +894,7 @@ window.GH_I18N = {
       "ng.title": "Nouveau jeu en développement",
       "ng.badge1": "En développement",
       "ng.badge2": "Spin-off de Garden Hunt",
-      "ng.name": "GardenDash",
+      "ng.name": "Garden Dash",
       "ng.catch": "Une course à huit pour la fête de Slugnail Village !",
       "ng.story": "Maintenant que l'affaire des Lolidium Slimes est réglée, Slugnail Village organise une fête ! L'épreuve phare : une course à pied à huit. Le premier à franchir la ligne d'arrivée l'emporte.",
       "ng.p1.t": "Une course à huit",
@@ -1091,9 +1091,9 @@ window.GH_I18N = {
 
     /* ================= Deutsch ================= */
     "de": {
-      "ticker.6": "Neues Spiel GardenDash in Entwicklung!",
-      "topic.newgame": "Ein Garden-Hunt-Spin-off: Unser neues Spiel GardenDash ist in Entwicklung!",
-      "nav.newgame": "Neues Spiel: GardenDash",
+      "ticker.6": "Neues Spiel Garden Dash in Entwicklung!",
+      "topic.newgame": "Ein Garden-Hunt-Spin-off: Unser neues Spiel Garden Dash ist in Entwicklung!",
+      "nav.newgame": "Neues Spiel: Garden Dash",
       "event.rp.title": "Messebericht",
       "event.rp1.t": "Unzählige Besucher vor Ort haben gespielt",
       "event.rp1.d": "Schon vor Einlass bildeten sich lange Schlangen, und an unserem Stand wurde fast ununterbrochen gespielt. An beiden Tagen haben viele die chinesischsprachige Demo ausprobiert.",
@@ -1106,7 +1106,7 @@ window.GH_I18N = {
       "ng.title": "Neues Spiel in Entwicklung",
       "ng.badge1": "In Entwicklung",
       "ng.badge2": "Garden-Hunt-Spin-off",
-      "ng.name": "GardenDash",
+      "ng.name": "Garden Dash",
       "ng.catch": "Ein Wettlauf zu acht beim Fest in Slugnail Village!",
       "ng.story": "Der Ärger mit den Lolidium Slimes ist vorbei, und Slugnail Village feiert ein Fest! Höhepunkt ist ein Wettlauf mit acht Läufern. Wer zuerst im Ziel ist, gewinnt.",
       "ng.p1.t": "Wettlauf mit 8 Läufern",
@@ -1303,9 +1303,9 @@ window.GH_I18N = {
 
     /* ================= Español ================= */
     "es": {
-      "ticker.6": "¡Nuevo juego GardenDash en desarrollo!",
-      "topic.newgame": "Un spin-off de Garden Hunt: ¡nuestro nuevo juego GardenDash está en desarrollo!",
-      "nav.newgame": "Nuevo juego: GardenDash",
+      "ticker.6": "¡Nuevo juego Garden Dash en desarrollo!",
+      "topic.newgame": "Un spin-off de Garden Hunt: ¡nuestro nuevo juego Garden Dash está en desarrollo!",
+      "nav.newgame": "Nuevo juego: Garden Dash",
       "event.rp.title": "Crónica de la feria",
       "event.rp1.t": "Muchísima gente de allí vino a jugar",
       "event.rp1.d": "Había colas desde antes de abrir las puertas, y en nuestro stand casi siempre había alguien jugando. Durante los dos días, mucha gente disfrutó de la demo en chino.",
@@ -1318,7 +1318,7 @@ window.GH_I18N = {
       "ng.title": "Nuevo juego en desarrollo",
       "ng.badge1": "En desarrollo",
       "ng.badge2": "Spin-off de Garden Hunt",
-      "ng.name": "GardenDash",
+      "ng.name": "Garden Dash",
       "ng.catch": "¡Una carrera de ocho en la fiesta de Slugnail Village!",
       "ng.story": "Resuelto por fin el lío de los Lolidium Slimes, ¡Slugnail Village celebra una fiesta! El plato fuerte: una carrera a pie de ocho corredores. Gana el primero en llegar a la meta.",
       "ng.p1.t": "Carrera de 8 corredores",
@@ -1515,9 +1515,9 @@ window.GH_I18N = {
 
     /* ================= Italiano ================= */
     "it": {
-      "ticker.6": "Nuovo gioco GardenDash in sviluppo!",
-      "topic.newgame": "Uno spin-off di Garden Hunt: il nostro nuovo gioco GardenDash è in sviluppo!",
-      "nav.newgame": "Nuovo gioco: GardenDash",
+      "ticker.6": "Nuovo gioco Garden Dash in sviluppo!",
+      "topic.newgame": "Uno spin-off di Garden Hunt: il nostro nuovo gioco Garden Dash è in sviluppo!",
+      "nav.newgame": "Nuovo gioco: Garden Dash",
       "event.rp.title": "Resoconto della fiera",
       "event.rp1.t": "Tantissime persone del posto sono venute a giocare",
       "event.rp1.d": "C'era la fila già prima dell'apertura, e al nostro stand c'era quasi sempre qualcuno che giocava. Nei due giorni in tanti hanno provato la demo in cinese.",
@@ -1530,7 +1530,7 @@ window.GH_I18N = {
       "ng.title": "Nuovo gioco in sviluppo",
       "ng.badge1": "In sviluppo",
       "ng.badge2": "Spin-off di Garden Hunt",
-      "ng.name": "GardenDash",
+      "ng.name": "Garden Dash",
       "ng.catch": "Una corsa a otto alla festa di Slugnail Village!",
       "ng.story": "Risolto finalmente il caos dei Lolidium Slime, Slugnail Village organizza una festa! L'evento principale: una corsa a piedi con otto concorrenti. Vince chi arriva primo al traguardo.",
       "ng.p1.t": "Corsa a 8",

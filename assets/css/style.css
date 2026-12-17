@@ -1169,3 +1169,4 @@ kbd {
 /* 翻訳適用前のチラつき防止（main.js / 3秒タイマーで解除） */
 html.i18n-pending body { visibility: hidden; }
 html:not([lang="ja"]) .ng-card__ja { display: none; }
+.ng-card__logo-b { margin-left: .28em; }
