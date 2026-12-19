@@ -57,7 +57,7 @@ tools/check-i18n.mjs    … 翻訳の抜け漏れチェック
 - 写真は `assets/img/event/`（公式告知に掲載のブース・会場写真。来場者の顔はぼかし済みのもの）。クリックで拡大表示します。
 - **出展記念 80%OFF セールの告知**（購入ボタン上の小さな告知と、セクション下のセール枠）は `data-until="2026-12-01T03:00:00+09:00"` を付けてあり、**セール終了時刻（12月1日（火）午前3時・日本時間）を過ぎると自動で非表示**になります。次のセールで使い回すときは、文言と `data-until` の日時を書き換えてください。
 
-- 「会場レポート」（`.event-report`）：現地での反応（たくさん遊んでもらえた／『ガーデンハント』を知っている方が来てくれた／キャラクターが好評でぬいぐるみを望む声も）。詳しいレポートはポートフォリオ（https://kamiena.github.io/portfolio/ ）で公開予定。
+- 「会場レポート」（`.event-report`）：現地での反応（たくさん遊んでもらえた／『ガーデンハント』を知っている方が来てくれた／キャラクターが好評でぬいぐるみを望む声も）。詳しいレポートはポートフォリオ（https://kamiena.com/ ）で公開予定。
 
 ## 開発中の新作（ガーデンダッシュ）
 
@@ -139,12 +139,12 @@ tools/check-i18n.mjs    … 翻訳の抜け漏れチェック
 
 GitHub Pages の場合：リポジトリの **Settings → Pages** で、公開するブランチとフォルダ `/ (root)` を選ぶだけです。
 
-> SNS でシェアしたときのサムネイル（キービジュアル）は `index.html` の `og:image` / `twitter:image` で指定しています（公開URL `https://kamiena.github.io/GardenHunt/` の絶対パス）。独自ドメインなどに移す場合は、ここの URL も書き換えてください。
+> SNS でシェアしたときのサムネイル（キービジュアル）は `index.html` の `og:image` / `twitter:image` で指定しています（公開URL `https://gardenhunt.kamiena.com/` の絶対パス）。独自ドメインなどに移す場合は、ここの URL も書き換えてください。
 
 ## Google 検索への登録
 
-- `sitemap.xml` … Google Search Console に送信するサイトマップ（`https://kamiena.github.io/GardenHunt/sitemap.xml`）。
-- Search Console では「URL プレフィックス」で `https://kamiena.github.io/GardenHunt/` を登録します。所有権の確認用の `<meta name="google-site-verification" …>` は `index.html` の `<head>` に入れます。
+- `sitemap.xml` … Google Search Console に送信するサイトマップ（`https://gardenhunt.kamiena.com/sitemap.xml`）。
+- Search Console では「URL プレフィックス」で `https://gardenhunt.kamiena.com/` を登録します。所有権の確認用の `<meta name="google-site-verification" …>` は `index.html` の `<head>` に入れます。
 
 ローカルで確認する場合：
 
