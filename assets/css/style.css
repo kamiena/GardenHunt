@@ -763,9 +763,22 @@ kbd {
 }
 .event-log__name { font-family: var(--font-head); font-weight: var(--head-weight); font-size: .98rem; line-height: 1.6; color: var(--ink-900); }
 .event-log__text { font-size: .9rem; line-height: 1.8; color: var(--ink-700); }
+.event-log__item--photo { grid-template-columns: 8.5em minmax(0, 1fr) 200px; grid-template-rows: auto 1fr; }
+.event-log__item--photo .event-log__text { align-self: start; }
+.event-log__fig { grid-column: 3; grid-row: 1 / span 2; margin: 0; display: grid; gap: 6px; align-content: start; }
+.event-log__photo {
+  display: block; padding: 0; border: 0; cursor: zoom-in; background: none;
+  border-radius: var(--radius-md); overflow: hidden; box-shadow: var(--shadow-card);
+}
+.event-log__photo img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 40%; transition: transform .3s ease; }
+.event-log__photo:hover img { transform: scale(1.03); }
+.event-log__photo:focus-visible { outline: 3px solid var(--blue-500); outline-offset: 3px; }
+.event-log__note { margin-top: 0; }
 @media (max-width: 640px) {
-  .event-log__item { grid-template-columns: minmax(0, 1fr); padding: 12px 2px; }
+  .event-log__item, .event-log__item--photo { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; padding: 12px 2px; }
   .event-log__date { grid-row: auto; font-size: .84rem; }
+  .event-log__fig { grid-column: auto; grid-row: auto; margin-top: 8px; }
+  .event-log__photo img { aspect-ratio: 4 / 3; object-position: 50% 45%; }
 }
 
 /* ---------- NEW GAME（ガーデンダッシュ） ---------- */
