@@ -740,6 +740,34 @@ kbd {
   margin-top: 16px; font-size: .88rem; color: var(--ink-700); text-align: center;
 }
 
+/* これまでの出展・展示 */
+.event-log {
+  margin-top: 20px; padding: clamp(20px, 3vw, 30px);
+  background: #fff; border-radius: var(--radius-lg); box-shadow: var(--shadow-card);
+  scroll-margin-top: 80px;
+}
+.event-log__title {
+  font-family: var(--font-head); font-weight: var(--head-weight);
+  font-size: clamp(1.1rem, 2.4vw, 1.3rem); color: var(--blue-700); text-align: center;
+  margin-bottom: 8px;
+}
+.event-log__list { list-style: none; margin: 0; padding: 0; }
+.event-log__item {
+  display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 2px 18px;
+  padding: 14px 4px; border-top: 1px dashed var(--sky-300);
+}
+.event-log__item:first-child { border-top: 0; }
+.event-log__date {
+  grid-row: span 2; font-family: var(--font-display); font-weight: 600; font-size: .9rem;
+  letter-spacing: .04em; color: var(--pink-700); line-height: 1.7;
+}
+.event-log__name { font-family: var(--font-head); font-weight: var(--head-weight); font-size: .98rem; line-height: 1.6; color: var(--ink-900); }
+.event-log__text { font-size: .9rem; line-height: 1.8; color: var(--ink-700); }
+@media (max-width: 640px) {
+  .event-log__item { grid-template-columns: minmax(0, 1fr); padding: 12px 2px; }
+  .event-log__date { grid-row: auto; font-size: .84rem; }
+}
+
 /* ---------- NEW GAME（ガーデンダッシュ） ---------- */
 .newgame {
   background:
