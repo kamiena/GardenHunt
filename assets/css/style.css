@@ -846,6 +846,10 @@ kbd {
 }
 .ng-point__title { font-family: var(--font-head); font-weight: var(--head-weight); font-size: 1.02rem; line-height: 1.5; color: var(--ink-900); }
 .ng-point__text { font-size: .9rem; line-height: 1.85; color: var(--ink-700); }
+.ng-card__cta { display: flex; justify-content: center; margin: 4px 0 20px; }
+.ng-card__cta .btn { max-width: 100%; text-align: center; }
+.ng-card__cta .btn > span { text-wrap-style: balance; }
+@media (max-width: 480px) { .ng-card__cta .btn { padding-inline: 1.2em; gap: .45em; } }
 .ng-card__note {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 14px;
   padding-top: 16px; border-top: 1px dashed var(--sky-300);
